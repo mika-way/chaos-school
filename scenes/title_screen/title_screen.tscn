@@ -1,0 +1,43 @@
+[gd_scene load_steps=2 format=3 uid="uid://e4vqturjj22l"]
+
+[ext_resource type="Script" path="res://scripts/titlescreen/title_screen.gd" id="1_mlwfd"]
+
+[node name="TitleScreen" type="Control"]
+layout_mode = 3
+anchor_right = 1.009
+anchor_bottom = 0.997
+offset_right = -0.368042
+offset_bottom = -0.0560303
+script = ExtResource("1_mlwfd")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 400.0
+offset_top = 100.0
+offset_right = 750.0
+offset_bottom = 250.0
+theme_override_font_sizes/font_size = 56
+text = "Chaos School"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="button_start" type="Button" parent="."]
+layout_mode = 0
+offset_left = 45.0
+offset_top = 400.0
+offset_right = 360.0
+offset_bottom = 550.0
+theme_override_font_sizes/font_size = 35
+text = "Start"
+
+[node name="button_cancel" type="Button" parent="."]
+layout_mode = 0
+offset_left = 735.0
+offset_top = 400.0
+offset_right = 1050.0
+offset_bottom = 550.0
+theme_override_font_sizes/font_size = 35
+text = "Quit Game"
+
+[connection signal="pressed" from="button_start" to="." method="start_just_pressed"]
+[connection signal="pressed" from="button_cancel" to="." method="cancel_just_pressed"]
